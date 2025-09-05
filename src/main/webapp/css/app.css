@@ -1,0 +1,237 @@
+/*
+  Futuristic Theme CSS for Employee Management System
+  Author: ChatGPT
+*/
+
+/* --- Base Styles and Variables --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #4CAF50; /* Vibrant green */
+    --accent-color: #8BC34A; /* Lighter green */
+    --background-dark: #121212; /* Dark background */
+    --surface-dark: #1E1E1E; /* Dark surface */
+    --text-light: #E0E0E0; /* Light text */
+    --text-muted: #BDBDBD; /* Muted text */
+    --border-color: #424242; /* Border */
+    --shadow-color: #000000; /* Shadow */
+    --button-bg: #2C2C2C; /* Header button bg */
+    --form-bg: #2a2a2a; /* Form background (grayish) */
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-light);
+    background-color: var(--background-dark);
+}
+
+/* --- Container and Card Styles --- */
+.container {
+    background: rgba(30, 30, 30, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    max-width: 1100px;
+    width: 95%;
+    margin: 40px auto;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* --- Heading and Text --- */
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+/* --- Header & Navigation --- */
+.header-card {
+    background: rgba(30, 30, 30, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    width: 95%;
+    max-width: 1100px;
+    padding: 20px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.header-card a {
+    color: #ffffff !important;   /* Always white */
+    background-color: var(--button-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+}
+
+.header-card a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+}
+
+/* --- Dashboard Cards --- */
+.card {
+    border-radius: 16px;
+    border: none;
+    padding: 20px;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* --- Table Styles --- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface-dark);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.data-table th, .data-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent-color);
+    background-color: #1a1a1a;
+}
+
+.data-table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.data-table tbody tr:hover {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+/* --- Buttons inside Table --- */
+.data-table .btn-delete {
+    background-color: #f44336;  /* Red */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.data-table .btn-delete:hover {
+    background-color: #d32f2f;
+}
+
+/* --- Form Styling --- */
+form {
+    background: var(--form-bg); /* Grayish */
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-light);
+}
+
+form input, 
+form textarea, 
+form select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: #2f2f2f; /* Slightly gray */
+    color: var(--text-light);
+    font-size: 1rem;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus, 
+form textarea:focus, 
+form select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(76,175,80,0.4);
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    .data-table, .data-table thead, .data-table tbody, .data-table th, .data-table td, .data-table tr {
+        display: block;
+    }
+    .data-table thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    .data-table td {
+        position: relative;
+        padding-left: 50%;
+    }
+    .data-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+        color: var(--text-muted);
+    }
+}
